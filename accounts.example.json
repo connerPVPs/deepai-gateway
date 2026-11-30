@@ -1,0 +1,10 @@
+{
+  "accounts": [
+    {
+      "name": "primary",
+      "apiKey": "00000000-0000-0000-0000-000000000000",
+      "maxConcurrent": 8,
+      "rpm": 300
+    }
+  ]
+}
