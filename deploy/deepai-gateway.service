@@ -1,0 +1,16 @@
+[Unit]
+Description=DeepAI 3-account gateway (loopback behind fleet master)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=user
+Group=user
+WorkingDirectory=/data/workspace/deepai
+EnvironmentFile=/data/workspace/deepai/deepai.env
+ExecStart=/usr/local/bin/node /data/workspace/deepai/deepai-direct.mjs
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
