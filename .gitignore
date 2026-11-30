@@ -1,0 +1,8 @@
+deepai-accounts.json
+deepai-account.key
+deepai-transport.json
+deepai-catalog.json
+node_modules/
+*.log
+.env
+.DS_Store
